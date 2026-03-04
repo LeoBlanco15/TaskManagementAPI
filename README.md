@@ -258,21 +258,6 @@ Building this project taught me:
 
 ---
 
-## 🚧 Future Enhancements
-
-- [ ] Role-based authorization attributes
-- [ ] Integration tests with TestContainers
-- [ ] CI/CD pipeline (GitHub Actions)
-- [ ] Rate limiting middleware
-- [ ] Response caching
-- [ ] SignalR for real-time notifications
-- [ ] Email service for password reset
-- [ ] API versioning
-- [ ] Health check endpoints
-- [ ] Kubernetes deployment manifests
-
----
-
 ## 📝 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -281,20 +266,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Your Name**
+**Leonardo Blanco**
 
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
-- Portfolio: [yourwebsite.com](https://yourwebsite.com)
-
----
-
-## 🙏 Acknowledgments
-
-- [Clean Code](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882) by Robert C. Martin
-- [Clean Architecture](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164) by Robert C. Martin
-- [ASP.NET Core Documentation](https://docs.microsoft.com/aspnet/core)
+- LinkedIn: [Leonardo Blanco](https://www.linkedin.com/in/leonardo-blanco-87b5a81a4/)
+- Email: Leo.b150@gmail.com
+- Portfolio: [GitHub](https://github.com/LeoBlanco15)
 
 ---
-
-⭐ **If you found this project helpful, please consider giving it a star!**
